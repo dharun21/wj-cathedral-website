@@ -61,7 +61,7 @@ export function AboutUsPage() {
         <div className="container about-founder__layout">
           <Reveal className="about-founder__media">
             <div className="about-founder__frame"><img src="./academics/faculty/paulraj.jpg" alt={t('aboutPage.founder.imageAlt')} /></div>
-            <span>{t('aboutPage.founder.role')}</span>
+            <span>{t('aboutPage.founder.role')}</span> 
           </Reveal>
           <Reveal className="about-founder__copy" delay={0.08}>
             <p className="about-founder__eyebrow">{t('aboutPage.founder.eyebrow')}</p>
