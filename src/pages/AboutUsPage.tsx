@@ -48,7 +48,7 @@ export function AboutUsPage() {
             <p className="eyebrow">{t('aboutPage.story.eyebrow')}</p>
             <h2>{t('aboutPage.story.title')}</h2>
           </Reveal>
-          <Reveal className="about-story__copy" delay={0.08}>
+          <Reveal className="about-story__copy" delay={0.08}> 
             <p>{t('aboutPage.story.body1')}</p>
             <p>{t('aboutPage.story.body2')}</p>
             <div><UsersRound size={21} aria-hidden="true" /><span>{t('aboutPage.story.note')}</span></div>
